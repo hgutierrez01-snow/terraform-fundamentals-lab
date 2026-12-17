@@ -1,0 +1,19 @@
+APPLICATION CONFIGURATION
+
+Project: askit
+Environment: dev
+Identifier: hot-dove
+Region: northamerica-northeast1
+Replicas: 2
+Logging: true
+
+TAGS
+Owner: platform-team
+Department: IT
+Managed By: terraform
+
+COMPANY POLICIES
+Security Policy: Enabled
+Access Control: Internal Only
+Data Classification: Confidential
+Backup Policy: Enabled
